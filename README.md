@@ -34,6 +34,6 @@ pnpm build
 
 ```
 src/
-├── index.ts                 # Ana giriş noktası
-└── AniListTokenGenerator.ts # Token generator sınıfı
+├── index.ts                 
+└── AniListTokenGenerator.ts 
 ```
